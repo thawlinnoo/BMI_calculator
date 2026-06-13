@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Let's calculate BMI with me!!!</h1>
+    <h2>This is the formula to calculate BMI.</h2>
+    <h3>BMI = weight(kg)/ height^2 (m^2)</h3>
+    <h3> Adult BMI Categories </h3>
+    <ul>
+        <li> Less than 18.5 is underweight </li>
+        <li> 18.5 to 24.9 is Normal weight </li>
+        <li> 25.0 to 29.9 is Overweight </li>
+        <li> 30.0 or higher is Obesity </li>            
+    </ul>
+    
+
+    <div>
+
+        <label>Enter your Weight (kg): </label>
+        <input id="weight">
+
+    </div>
+
+
+    <div>
+      
+        <label>Enter your Height(Feet): </label>
+        <input id="feet">   
+
+        <label>(Inches): </label>
+        <input id="inches">
+
+    </div>
+
+
+    <button id="calculate">Calculate</button>
+
+    <p id="result">Result here</p>
+
+    
+</body>
+    <script src="index.js"></script>
+</html>
